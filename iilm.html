@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>IILM University | Our Campuses</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+
+        header {
+            background-color: #002147;
+            padding: 20px;
+            text-align: center;
+            color: #fff;
+        }
+
+        header h1 {
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        nav {
+            background-color: #004080;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            padding: 40px;
+        }
+
+        .campus-link {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .campus {
+            display: flex;
+            background-color: #fff;
+            margin-bottom: 35px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            animation: fadeUp 1s ease forwards;
+            transition: transform 0.4s ease;
+        }
+
+        .campus:hover {
+            transform: translateY(-8px) scale(1.02);
+        }
+
+        .campus img {
+            width: 380px;
+            height: 260px;
+            object-fit: cover;
+        }
+
+        .campus-content {
+            padding: 25px;
+        }
+
+        .campus-content h2 {
+            margin-top: 0;
+            color: #002147;
+        }
+
+        footer {
+            background-color: #002147;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .campus {
+                flex-direction: column;
+            }
+
+            .campus img {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>IILM University – Our Campuses</h1>
+</header>
+
+<nav>
+    <a href="https://iilm.edu/" target="_blank">Home</a>
+    <a href="https://iilm.edu/programs/" target="_blank">Programs</a>
+    <a href="https://iilm.edu/our-campuses/" target="_blank">Campuses</a>
+    <a href="https://iilm.edu/admissions/" target="_blank">Admissions</a>
+</nav>
+
+<div class="container">
+
+    <!-- Gurugram -->
+    <a class="campus-link" href="https://iilm.edu/" target="_blank">
+        <div class="campus">
+            <img src="https://tse3.mm.bing.net/th/id/OIP._gD9KeqWioWGUfHnwwL5DAHaE8?rs=1&pid=ImgDetMain" alt="IILM Gurugram">
+            <div class="campus-content">
+                <h2>IILM University, Gurugram</h2>
+                <p>
+                    Established under The Haryana Private Universities Act, the Gurugram campus offers
+                    world-class infrastructure, modern classrooms, hostels, and a vibrant academic culture.
+                </p>
+            </div>
+        </div>
+    </a>
+
+    <!-- Greater Noida -->
+    <a class="campus-link" href="https://iilm.edu.in/" target="_blank">
+        <div class="campus">
+            <img src="https://iilm.edu.in/uploads/all/610/conversions/about_1-full.webp" alt="IILM Greater Noida">
+            <div class="campus-content">
+                <h2>IILM University, Greater Noida</h2>
+                <p>
+                    Located in Knowledge Park, Greater Noida, this campus is known for excellence in management,
+                    engineering, and liberal arts education.
+                </p>
+            </div>
+        </div>
+    </a>
+
+    <!-- Lodhi Road -->
+    <a class="campus-link" href="https://www.iilm.edu/lodhiroad/" target="_blank">
+        <div class="campus">
+            <img src="https://www.admission.mba/wp-content/uploads/IILM-lodhi-road-Campus-300x202.jpg" alt="IILM Lodhi Road">
+            <div class="campus-content">
+                <h2>IILM Lodhi Road, New Delhi</h2>
+                <p>
+                    A premier management institute in the heart of Delhi with strong industry exposure
+                    and a powerful alumni network.
+                </p>
+            </div>
+        </div>
+    </a>
+
+    <!-- Jaipur -->
+    <a class="campus-link" href="https://www.iilm.ac.in/jaipur/" target="_blank">
+        <div class="campus">
+            <img src="https://images.shiksha.com/mediadata/images/1493721562phpZAPdKZ.png">
+            <div class="campus-content">
+                <h2>IILM Academy of Higher Learning, Jaipur</h2>
+                <p>
+                    The Jaipur campus focuses on professional and leadership education through
+                    industry-oriented academic programs.
+                </p>
+            </div>
+        </div>
+    </a>
+
+    <!-- Lucknow -->
+    <a class="campus-link" href="https://www.iilm.ac.in/lucknow/" target="_blank">
+        <div class="campus">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.0xM3z9IsA0yWwdgZt6D3gAHaFj?rs=1&pid=ImgDetMain" alt="IILM Lucknow">
+            <div class="campus-content">
+                <h2>IILM Academy of Higher Learning, Lucknow</h2>
+                <p>
+                    Established in 2004, the Lucknow campus offers PGDM programs and contributes
+                    significantly to IILM’s academic excellence.
+                </p>
+            </div>
+        </div>
+    </a>
+
+</div>
+
+<footer>
+    <p>© 2024 IILM University. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
